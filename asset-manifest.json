@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.css": "/Nxt-Trendz-CartFeatures/static/css/main.ed624781.chunk.css",
+    "main.js": "/Nxt-Trendz-CartFeatures/static/js/main.7afc3cbd.chunk.js",
+    "main.js.map": "/Nxt-Trendz-CartFeatures/static/js/main.7afc3cbd.chunk.js.map",
+    "runtime-main.js": "/Nxt-Trendz-CartFeatures/static/js/runtime-main.360886f7.js",
+    "runtime-main.js.map": "/Nxt-Trendz-CartFeatures/static/js/runtime-main.360886f7.js.map",
+    "static/js/2.42f97252.chunk.js": "/Nxt-Trendz-CartFeatures/static/js/2.42f97252.chunk.js",
+    "static/js/2.42f97252.chunk.js.map": "/Nxt-Trendz-CartFeatures/static/js/2.42f97252.chunk.js.map",
+    "index.html": "/Nxt-Trendz-CartFeatures/index.html",
+    "static/css/main.ed624781.chunk.css.map": "/Nxt-Trendz-CartFeatures/static/css/main.ed624781.chunk.css.map",
+    "static/js/2.42f97252.chunk.js.LICENSE.txt": "/Nxt-Trendz-CartFeatures/static/js/2.42f97252.chunk.js.LICENSE.txt"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.360886f7.js",
+    "static/js/2.42f97252.chunk.js",
+    "static/css/main.ed624781.chunk.css",
+    "static/js/main.7afc3cbd.chunk.js"
+  ]
+}
